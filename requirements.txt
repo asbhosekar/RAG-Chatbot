@@ -1,0 +1,10 @@
+streamlit
+pypdf2
+langchain
+faiss-cpu
+openai
+langchain_community
+tiktoken
+langchain_anthropic
+python-dotenv
+reportlab
